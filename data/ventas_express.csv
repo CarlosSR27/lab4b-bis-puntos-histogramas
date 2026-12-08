@@ -1,0 +1,121 @@
+fecha,dia_semana,tienda,ciudad,tipo_dia,ventas,clientes
+2026-10-24,Sáb,Cumbayá,Quito,Fin de semana,2466,65
+2026-10-24,Sáb,El Batán,Cuenca,Fin de semana,2172,55
+2026-10-24,Sáb,El Inca,Quito,Fin de semana,2254,62
+2026-10-24,Sáb,Samborondón,Guayaquil,Fin de semana,2699,64
+2026-10-25,Dom,Cumbayá,Quito,Fin de semana,2469,70
+2026-10-25,Dom,El Batán,Cuenca,Fin de semana,2109,58
+2026-10-25,Dom,El Inca,Quito,Fin de semana,2453,66
+2026-10-25,Dom,Samborondón,Guayaquil,Fin de semana,2641,65
+2026-10-26,Lun,Cumbayá,Quito,Laborable,1632,41
+2026-10-26,Lun,El Batán,Cuenca,Laborable,1155,34
+2026-10-26,Lun,El Inca,Quito,Laborable,1516,38
+2026-10-26,Lun,Samborondón,Guayaquil,Laborable,1794,45
+2026-10-27,Mar,Cumbayá,Quito,Laborable,1623,42
+2026-10-27,Mar,El Batán,Cuenca,Laborable,1302,42
+2026-10-27,Mar,El Inca,Quito,Laborable,1529,45
+2026-10-27,Mar,Samborondón,Guayaquil,Laborable,1782,39
+2026-10-28,Mié,Cumbayá,Quito,Laborable,1757,42
+2026-10-28,Mié,El Batán,Cuenca,Laborable,1482,41
+2026-10-28,Mié,El Inca,Quito,Laborable,1669,45
+2026-10-28,Mié,Samborondón,Guayaquil,Laborable,1724,39
+2026-10-29,Jue,Cumbayá,Quito,Laborable,1532,38
+2026-10-29,Jue,El Batán,Cuenca,Laborable,1482,39
+2026-10-29,Jue,El Inca,Quito,Laborable,1471,43
+2026-10-29,Jue,Samborondón,Guayaquil,Laborable,1670,51
+2026-10-30,Vie,Cumbayá,Quito,Laborable,1880,49
+2026-10-30,Vie,El Batán,Cuenca,Laborable,1502,45
+2026-10-30,Vie,El Inca,Quito,Laborable,1687,39
+2026-10-30,Vie,Samborondón,Guayaquil,Laborable,1804,45
+2026-10-31,Sáb,Cumbayá,Quito,Fin de semana,2408,68
+2026-10-31,Sáb,El Batán,Cuenca,Fin de semana,2259,67
+2026-10-31,Sáb,El Inca,Quito,Fin de semana,2475,75
+2026-10-31,Sáb,Samborondón,Guayaquil,Fin de semana,2603,70
+2026-11-01,Dom,Cumbayá,Quito,Fin de semana,2695,73
+2026-11-01,Dom,El Batán,Cuenca,Fin de semana,2472,71
+2026-11-01,Dom,El Inca,Quito,Fin de semana,2456,66
+2026-11-01,Dom,Samborondón,Guayaquil,Fin de semana,3377,94
+2026-11-02,Lun,Cumbayá,Quito,Laborable,1600,37
+2026-11-02,Lun,El Batán,Cuenca,Laborable,1317,41
+2026-11-02,Lun,El Inca,Quito,Laborable,1569,43
+2026-11-02,Lun,Samborondón,Guayaquil,Laborable,1757,53
+2026-11-03,Mar,Cumbayá,Quito,Laborable,1645,49
+2026-11-03,Mar,El Batán,Cuenca,Laborable,1253,30
+2026-11-03,Mar,El Inca,Quito,Laborable,1484,46
+2026-11-03,Mar,Samborondón,Guayaquil,Laborable,1965,50
+2026-11-04,Mié,Cumbayá,Quito,Laborable,1562,48
+2026-11-04,Mié,El Batán,Cuenca,Laborable,1148,28
+2026-11-04,Mié,El Inca,Quito,Laborable,1330,34
+2026-11-04,Mié,Samborondón,Guayaquil,Laborable,1694,38
+2026-11-05,Jue,Cumbayá,Quito,Laborable,1570,36
+2026-11-05,Jue,El Batán,Cuenca,Laborable,1351,35
+2026-11-05,Jue,El Inca,Quito,Laborable,1605,43
+2026-11-05,Jue,Samborondón,Guayaquil,Laborable,1739,44
+2026-11-06,Vie,Cumbayá,Quito,Laborable,2534,62
+2026-11-06,Vie,El Batán,Cuenca,Laborable,1336,36
+2026-11-06,Vie,El Inca,Quito,Laborable,1570,41
+2026-11-06,Vie,Samborondón,Guayaquil,Laborable,1701,40
+2026-11-07,Sáb,Cumbayá,Quito,Fin de semana,2725,67
+2026-11-07,Sáb,El Batán,Cuenca,Fin de semana,2301,67
+2026-11-07,Sáb,El Inca,Quito,Fin de semana,2494,66
+2026-11-07,Sáb,Samborondón,Guayaquil,Fin de semana,2557,54
+2026-11-08,Dom,Cumbayá,Quito,Fin de semana,2620,67
+2026-11-08,Dom,El Batán,Cuenca,Fin de semana,2065,55
+2026-11-08,Dom,El Inca,Quito,Fin de semana,2367,66
+2026-11-08,Dom,Samborondón,Guayaquil,Fin de semana,2544,64
+2026-11-09,Lun,Cumbayá,Quito,Laborable,1578,46
+2026-11-09,Lun,El Batán,Cuenca,Laborable,1085,29
+2026-11-09,Lun,El Inca,Quito,Laborable,1531,47
+2026-11-09,Lun,Samborondón,Guayaquil,Laborable,1881,49
+2026-11-10,Mar,Cumbayá,Quito,Laborable,1463,39
+2026-11-10,Mar,El Batán,Cuenca,Laborable,1564,44
+2026-11-10,Mar,El Inca,Quito,Laborable,1296,34
+2026-11-10,Mar,Samborondón,Guayaquil,Laborable,1824,49
+2026-11-11,Mié,Cumbayá,Quito,Laborable,1634,37
+2026-11-11,Mié,El Batán,Cuenca,Laborable,1194,37
+2026-11-11,Mié,El Inca,Quito,Laborable,1480,37
+2026-11-11,Mié,Samborondón,Guayaquil,Laborable,1682,39
+2026-11-12,Jue,Cumbayá,Quito,Laborable,1445,34
+2026-11-12,Jue,El Batán,Cuenca,Laborable,1277,36
+2026-11-12,Jue,El Inca,Quito,Laborable,1447,40
+2026-11-12,Jue,Samborondón,Guayaquil,Laborable,1924,52
+2026-11-13,Vie,Cumbayá,Quito,Laborable,1948,52
+2026-11-13,Vie,El Batán,Cuenca,Laborable,1482,49
+2026-11-13,Vie,El Inca,Quito,Laborable,1574,56
+2026-11-13,Vie,Samborondón,Guayaquil,Laborable,1906,51
+2026-11-14,Sáb,Cumbayá,Quito,Fin de semana,2738,73
+2026-11-14,Sáb,El Batán,Cuenca,Fin de semana,2383,74
+2026-11-14,Sáb,El Inca,Quito,Fin de semana,1906,52
+2026-11-14,Sáb,Samborondón,Guayaquil,Fin de semana,2594,58
+2026-11-15,Dom,Cumbayá,Quito,Fin de semana,2497,65
+2026-11-15,Dom,El Batán,Cuenca,Fin de semana,320,8
+2026-11-15,Dom,El Inca,Quito,Fin de semana,2473,75
+2026-11-15,Dom,Samborondón,Guayaquil,Fin de semana,2735,73
+2026-11-16,Lun,Cumbayá,Quito,Laborable,1766,42
+2026-11-16,Lun,El Batán,Cuenca,Laborable,1515,44
+2026-11-16,Lun,El Inca,Quito,Laborable,1617,41
+2026-11-16,Lun,Samborondón,Guayaquil,Laborable,1835,44
+2026-11-17,Mar,Cumbayá,Quito,Laborable,1646,45
+2026-11-17,Mar,El Batán,Cuenca,Laborable,1188,40
+2026-11-17,Mar,El Inca,Quito,Laborable,1323,33
+2026-11-17,Mar,Samborondón,Guayaquil,Laborable,1566,33
+2026-11-18,Mié,Cumbayá,Quito,Laborable,1778,44
+2026-11-18,Mié,El Batán,Cuenca,Laborable,1573,50
+2026-11-18,Mié,El Inca,Quito,Laborable,1274,38
+2026-11-18,Mié,Samborondón,Guayaquil,Laborable,1756,48
+2026-11-19,Jue,Cumbayá,Quito,Laborable,1782,54
+2026-11-19,Jue,El Batán,Cuenca,Laborable,1025,30
+2026-11-19,Jue,El Inca,Quito,Laborable,1665,47
+2026-11-19,Jue,Samborondón,Guayaquil,Laborable,1691,43
+2026-11-20,Vie,Cumbayá,Quito,Laborable,1962,59
+2026-11-20,Vie,El Batán,Cuenca,Laborable,1446,40
+2026-11-20,Vie,El Inca,Quito,Laborable,1380,39
+2026-11-20,Vie,Samborondón,Guayaquil,Laborable,1921,53
+2026-11-21,Sáb,Cumbayá,Quito,Fin de semana,2618,73
+2026-11-21,Sáb,El Batán,Cuenca,Fin de semana,2007,60
+2026-11-21,Sáb,El Inca,Quito,Fin de semana,2558,72
+2026-11-21,Sáb,Samborondón,Guayaquil,Fin de semana,3781,103
+2026-11-22,Dom,Cumbayá,Quito,Fin de semana,2407,68
+2026-11-22,Dom,El Batán,Cuenca,Fin de semana,2326,61
+2026-11-22,Dom,El Inca,Quito,Fin de semana,2216,62
+2026-11-22,Dom,Samborondón,Guayaquil,Fin de semana,2313,53
